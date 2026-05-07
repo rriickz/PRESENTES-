@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Ideias de Presentes 💝</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .love-btn {
+      margin-top: 15px;
+      padding: 12px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #ff4b5c;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .love-btn:hover {
+      background: #e63946;
+      transform: scale(1.1);
+    }
+
+    .heart {
+      font-size: 30px;
+      display: none;
+      margin-top: 10px;
+      animation: pop 0.5s ease;
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0); }
+      100% { transform: scale(1); }
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      width: 250px;
+      padding: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #ff4b5c;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e63946;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 20px;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>💖 Ideias de Presentes 💖</h1>
+  <p>Oi amor 😄 se quiser me mimar, aqui vão algumas ideias...</p>
+
+  <!-- Botão interativo -->
+  <button class="love-btn" onclick="mostrarAmor()">Clique aqui ❤️</button>
+  <div id="mensagem" class="heart">💖 EU TE AMO 💖</div>
+</header>
+
+<div class="container">
+
+  <!-- Controle PS5 -->
+  <div class="card">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_650989-MLA46174136577_052021-F.webp">
+    <h3>Controle PS5 🎮</h3>
+    <p>Pra jogar pensando em você 😏</p>
+    <a class="btn" href="https://www.mercadolivre.com.br/controle-joystick-sem-fio-sony-playstation-dualsense-branco/p/MLB33997846?pdp_filters=item_id%3AMLB5437287448&from=gshop&matt_tool=61921241&matt_source=google" target="_blank">
+      Ver produto
+    </a>
+  </div>
+
+  <!-- Fone -->
+  <div class="card">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_882405-MLU74086991279_012024-F.webp">
+    <h3>Fone Gamer 🎧</h3>
+    <p>Pra ouvir música e lembrar de você</p>
+    <a class="btn" href="https://www.mercadolivre.com.br/fone-de-ouvido-headset-gamer-sem-fio-titorion-mintak-pro-tri-mode-wireless-24ghz-bluetooth-cabo-ultraleve-branco/p/MLB64609751" target="_blank">
+      Ver produto
+    </a>
+  </div>
+
+  <!-- Moto elétrica -->
+  <div class="card">
+    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_885801-MLU75743873062_042024-F.webp">
+    <h3>Moto Elétrica 🛵</h3>
+    <p>Pra gente dar role juntos 😎</p>
+    <a class="btn" href="https://www.mercadolivre.com.br/scooter-sem-cnh-bicicleta-eletrica-1000w-wehawk-super-velocidade-maxima-32kmh-autonomia-de-ate-60km-no-precisa-de-emplacamento-autopropelido-produzido-no-brasil-2025-cor-preto/p/MLB52693045?pdp_filters=item_id%3AMLB5504686140&from=gshop&matt_tool=65689161&matt_source=google" target="_blank">
+      Ver produto
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Feito com ❤️ por você</p>
+</footer>
+
+<script>
+  function mostrarAmor() {
+    let msg = document.getElementById("mensagem");
+    msg.style.display = "block";
+
+    // muda texto do botão depois do clique
+    event.target.innerText = "Você clicou 😍";
+  }
+</script>
+
+</body>
+</html>
